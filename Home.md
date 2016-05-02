@@ -1,4 +1,33 @@
 Welcome to the Blythe-Player-build- wiki!
+---
+# 1.9.4.1-------2016-5-2---------by bruce
+## version --1.9.4.1
+## date --2016-5-2
+## author --by bruce
+
+1.用美图秀秀，抠了半天的图，换了个牛奶皮肤。【程序猿抠图吐血三升】尝试下呗~
+2.用listview替换listbox重写了歌词秀
+3.歌词秀居中显示并自动滚屏，界面更美观
+4.处理异常不支持码率时报错|自动从播放列表清除不支持的码率文件
+5.列表文件自动定位
+6.修改切换上下曲目的算法问题
+7.其他一些bug fix和体验改进
+
+//----------------------------------------------------------
+
+# 1.9.4.1-------2016-5-2---------by bruce
+## version --1.9.4.1
+## date --2016-5-2
+## author --by bruce
+
+1. Mito Xiu Xiu, pull a half-day chart, changed the milk skin. [Program] ape matting vomiting three liters try the next chant ~
+2. Replace listview listbox rewritten lyrics show
+3. The lyrics show centered and auto-scroll, more beautiful interface
+4. The process does not support an exception error rate | automatically erased from the playlist does not support the bit rate files
+5. The list of files automatically positioned
+6. Modify the switch up and down the track algorithm problems
+7. Other bug fix and improved experience
+---
 原创软件：小布静听 2014-7-10更新到1.9.0.1 
 最近几天很闲，把之前的不完善的地方都重新编写了。主要如下： 
 添加文件夹，会扫描目录 
