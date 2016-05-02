@@ -1,9 +1,9 @@
 Welcome to the Blythe-Player-build- wiki!
 ---
 ### 1.9.4.1-------2016-5-2---------by bruce
-_**version --1.9.4.1**_
-_**date --2016-5-2**_
-_**author --by bruce**_
+* _**version --1.9.4.1**_
+* _**date --2016-5-2**_
+* _**author --by bruce**_
 
 * 1.用美图秀秀，抠了半天的图，换了个牛奶皮肤。【程序猿抠图吐血三升】尝试下呗~
 * 2.用listview替换listbox重写了歌词秀
@@ -15,10 +15,6 @@ _**author --by bruce**_
 
 //--------------------English changelogs---------------------------------
 
-### 1.9.4.1-------2016-5-2---------by bruce
-_**version --1.9.4.1**_
-_**date --2016-5-2**_
-_**author --by bruce**_
 
 * 1. Mito Xiu Xiu, pull a half-day chart, changed the milk skin. [Program] ape matting vomiting three liters try the next chant ~
 * 2. Replace listview listbox rewritten lyrics show
